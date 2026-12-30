@@ -2,7 +2,7 @@
 
 ## 紹介動画
 
-https://github.com/user-attachments/assets/c8c77c55-f42a-441e-9aef-6da8b35ffb42
+https://github.com/user-attachments/assets/a06943ec-2e62-43f5-829a-21d25366a6b2
 
 Astro + TypeScriptで生成する静的サイト。先生の編集はmicroCMS、配信はCloudflare Pagesを使います。
 
