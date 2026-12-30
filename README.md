@@ -1,5 +1,9 @@
 # 一輝塾 公式ホームページ
 
+## 紹介動画
+
+https://github.com/user-attachments/assets/c8c77c55-f42a-441e-9aef-6da8b35ffb42
+
 Astro + TypeScriptで生成する静的サイト。先生の編集はmicroCMS、配信はCloudflare Pagesを使います。
 
 - 公開先: https://ikkijuku-webpage.pages.dev/
